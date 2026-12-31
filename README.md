@@ -66,8 +66,8 @@ The head is [Google's GNM Head v4.0](https://github.com/google/GNM), an open par
 | `main.js` | Opens the app in a desktop window |
 | `run.bat` | Installs what is needed and starts the app on Windows |
 
-## Credits
+## Licence and credits
 
-Built by [Muhammad Anas](https://github.com/anasbalochh).
+Built by [Muhammad Anas](https://github.com/anasbalochh). This project's own code is under the [MIT licence](LICENSE).
 
-The head model is by Google (Apache-2.0) and three.js is by its authors (MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). This project is not affiliated with or endorsed by Google.
+The parts made by others keep their own licences: the head model is by Google (Apache-2.0) and three.js is by its authors (MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). This project is not affiliated with or endorsed by Google.
