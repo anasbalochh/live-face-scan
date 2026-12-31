@@ -1,0 +1,19 @@
+node_modules/
+dist/
+out/
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+
+# secrets
+.env
+.env.*
+*.pem
+*.key
+
+# face data exported from the app: keep your own scans private
+*-motion.json
+*identity-blueprint.json
+live-face-scan-parameters.json
+live-face-scan-head.obj

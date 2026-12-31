@@ -1,0 +1,13 @@
+{
+  "name": "live-face-scan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live face scan on your PC: your camera drives a parametric 3D head, with motion recording and OpenXR blendshapes",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}
